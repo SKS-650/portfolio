@@ -1,0 +1,1 @@
+"Summarize our progress so far, what we have completed, and what the immediate next steps are. Format it as a prompt I can feed back to you tomorrow to resume."
